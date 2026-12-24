@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.5.0: 2026-12-24
+
+### Added
+- **Notifications:** the latest update, collaborators who come online, sign-ins with their time (also on another device), and the last automatic save.
+- **Automatic saving (Pro):** every 20 seconds, for projects saved at least once. It stops when someone else saved a newer version. Can be switched off in the workspace preferences.
+
+### Changed
+- VoltCAD and VoltLEARN answer only on their sproject.id addresses.
+
 ## 2.4.0: 2026-12-24
 
 ### Added
