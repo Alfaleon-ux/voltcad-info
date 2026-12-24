@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.1: 2026-12-24
+
+### Fixed
+- The star count was missing on the live sites, because GitHub refuses Cloudflare's shared addresses.
+
 ## 2.3.0: 2026-12-24
 
 ### Added
