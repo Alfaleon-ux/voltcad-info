@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.6.0: 2026-12-24
+
+### Added
+- **Simulation menu on overload relays, motors and sensors.** While the simulation runs, rest the pointer on the part, hold a finger on it (tablet), or choose it from the list in *Properties*. While drawing, a right click offers it too. Opening it by hovering can be switched off. Nothing tried there changes the drawing.
+- **Overload relay:** motor overload with a chosen current, phase loss, blocked motor fan, hot panel, and a stuck 95-96 contact. The menu shows the bimetal heat and when the relay will trip.
+- **Motor:** shaft load from 0 to 200 %, locked rotor, blocked fan, phase loss and an insulation leak, with the winding temperature and what it does to the life of the insulation.
+- **Sensors:** the value around all 29 sensors (temperature, distance, level and so on) can be changed on the web.
+- **Heat time 1×, 10× or 60×.** It speeds up heat only; circuits, contacts and timers keep their own time. The web starts at 10×.
+- Each event explains its cause, effect and remedy in six languages, with the formula used. These are learning models, not maker's data.
+
+### Changed
+- A running motor that loses a phase keeps turning with about 1.7 times the current, until its protection trips. It still cannot start on two phases.
+
 ## 2.5.0: 2026-12-24
 
 ### Added

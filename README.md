@@ -8,7 +8,7 @@
 
 [**Open VoltCAD**](https://www.voltcad.sproject.id) · [**Open VoltLEARN**](https://www.voltlearn.sproject.id) · [The Volt Fams](https://www.volta.sproject.id) · [Changelog](CHANGELOG.md)
 
-[![Version](https://img.shields.io/badge/version-2.5.0-E8E8E8?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.6.0-E8E8E8?style=flat-square)](CHANGELOG.md)
 
 [![Rust](https://img.shields.io/badge/Rust-2024%20Edition-000000?style=flat-square&logo=rust)](https://www.rust-lang.org/)
 [![WebAssembly](https://img.shields.io/badge/WebAssembly-wasm32-654FF0?style=flat-square&logo=webassembly)](https://webassembly.org/)
