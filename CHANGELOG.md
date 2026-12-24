@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.4.0: 2026-12-24
+
+### Added
+- **Pro codes.** A signed-in person enters a code in the Pro dialog (or opens a `?redeem=` link) and gets the days of Pro the code names, added after their current Pro. Each code works once per account, up to its number of people and until its last day.
+- Direct links: `/?redeem=CODE` (code filled in) and `/?redeem` (Pro window).
+
 ## 2.3.1: 2026-12-24
 
 ### Fixed
