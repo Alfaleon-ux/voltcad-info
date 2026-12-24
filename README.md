@@ -8,7 +8,7 @@
 
 [**Open VoltCAD**](https://www.voltcad.sproject.id) · [**Open VoltLEARN**](https://www.voltlearn.sproject.id) · [The Volt Fams](https://www.volta.sproject.id) · [Changelog](CHANGELOG.md)
 
-[![Version](https://img.shields.io/badge/version-2.2.0-E8E8E8?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.3.0-E8E8E8?style=flat-square)](CHANGELOG.md)
 
 [![Rust](https://img.shields.io/badge/Rust-2024%20Edition-000000?style=flat-square&logo=rust)](https://www.rust-lang.org/)
 [![WebAssembly](https://img.shields.io/badge/WebAssembly-wasm32-654FF0?style=flat-square&logo=webassembly)](https://webassembly.org/)
@@ -36,6 +36,10 @@
 | **Desktop app** | [`egui`](https://github.com/emilk/egui) app that holds the CAD and the lessons. No packaged release yet. |
 
 VoltCAD and VoltLEARN share one version number and speak English, Indonesian, Japanese, Chinese, Spanish and German. (Lesson, case and quiz texts are in English and Indonesian.)
+
+## New in 2.3
+
+- **Help & feedback in both apps.** Report a problem, suggest an update, star the project with a live count from GitHub, or write to support@sproject.id for business.
 
 ## New in 2.2
 

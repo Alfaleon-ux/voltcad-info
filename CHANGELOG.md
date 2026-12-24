@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.3.0: 2026-12-24
+
+### Added
+- **Help & feedback in VoltCAD and VoltLEARN:** report a problem, give feedback or suggest an update, without an account and in six languages. The window shows which details go along (version, device, language, browser).
+- **Star button** that opens the public GitHub repository and shows GitHub's own number of stars.
+- **Contact for business:** support@sproject.id.
+
 ## 2.2.0: 2026-12-24
 
 ### Added
