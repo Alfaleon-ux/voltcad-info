@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.2.0: 2026-12-24
+
+### Added
+- **Each device has its own layout.** The app looks at how a device is operated and how large its screen is, not at the width of the window.
+- **VoltCAD on a phone is for viewing:** open a drawing, move and zoom, switch sheets, tap a part for its details, and read the BOM and checks. Drawing, simulation and export need a tablet or a computer.
+- **VoltCAD on a tablet draws with a finger or a pen:** a tool rail, actions beside the drawing (finish, rotate, duplicate, delete), selecting several, and the menu under a held finger. Parts, wire corners and notes are put down on lifting the finger, and a line near a pin goes to that pin.
+- **VoltLEARN on phones and tablets:** sections in a bar with icons, and lists that open over the page.
+
+### Fixed
+- Zooming with two fingers no longer puts down a part or a wire corner.
+- In a view-only drawing, a finger that starts on a part now moves the view.
+
 ## 2.1.3: 2026-12-24
 
 ### Changed

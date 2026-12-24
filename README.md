@@ -8,7 +8,7 @@
 
 [**Open VoltCAD**](https://www.voltcad.sproject.id) · [**Open VoltLEARN**](https://www.voltlearn.sproject.id) · [The Volt Fams](https://www.volta.sproject.id) · [Changelog](CHANGELOG.md)
 
-[![Version](https://img.shields.io/badge/version-2.1.3-E8E8E8?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.2.0-E8E8E8?style=flat-square)](CHANGELOG.md)
 
 [![Rust](https://img.shields.io/badge/Rust-2024%20Edition-000000?style=flat-square&logo=rust)](https://www.rust-lang.org/)
 [![WebAssembly](https://img.shields.io/badge/WebAssembly-wasm32-654FF0?style=flat-square&logo=webassembly)](https://webassembly.org/)
@@ -37,8 +37,11 @@
 
 VoltCAD and VoltLEARN share one version number and speak English, Indonesian, Japanese, Chinese, Spanish and German. (Lesson, case and quiz texts are in English and Indonesian.)
 
-## New in 2.1
+## New in 2.2
 
+- **A layout for each device.** Computers and tablets draw, edit and view; phones view. A tablet gets a tool rail, a bar of actions beside the drawing and a menu under a held finger; a phone gets the sheet, its details and a bar at the bottom.
+- **VoltLEARN on phones and tablets.** The sections sit in a bar with icons, and the lists open over the page.
+- **Drawing sheets are made on the server** (2.1.3), so the unmarked drawing of a Free account never reaches the browser.
 - **Watermark on Free drawings.** Voltå and a line of text run faintly across the whole sheet. Since 2.1.1 a Free sheet is saved as one picture with the watermark in it, so there is no layer to delete.
 - **Exports in your language.** Title block, legend, component names and BOM follow the language setting.
 - **Right-click menu** that follows the command, the selection or the empty sheet, and **standard CAD hotkeys** for macOS and Windows (press `?` in the editor for the list).
