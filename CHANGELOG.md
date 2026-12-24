@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.7.1: 2026-12-24
+
+### Added
+- **30 electronics symbols that simulate.** Logic in the style of IEC 60617-12 (AND, OR, NAND, NOR, XOR, XNOR, NOT, buffer, Schmitt trigger, SR, D and JK flip-flops, 4-bit counter), Zener and Schottky diodes, PNP and P-MOS transistors, thyristor, triac, optocoupler, voltage regulator, 555 timer, potentiometer, function generator and clock.
+- **Oscilloscope on the sheet.** Two channels are drawn live on its own screen. Its menu shows a larger picture with Vpp, RMS and frequency, and sets time and volts per division.
+- **Digital voltmeter and ammeter** that show their number on the sheet, DC or AC by themselves.
+- **27 instrumentation symbols in the style of ANSI/ISA-5.1:** 4-20 mA transmitters and indicators, controllers, high-high and low-low switches, trip amplifier, 2oo3 voting, control, shutdown and blowdown valves, tank and vessel.
+- **Process simulation.** Parts with the same loop number (TK101, LT101, LIC101, LV101) act on one another. Supply, draw-off, set-point, manual operation, a stuck valve and a failed transmitter can be tried while the simulation runs, explained in six languages.
+- **Eight example circuits:** half adder, 555 blinker, 4-bit counter, op-amp amplifier, 5 V power supply, 4-20 mA pressure loop, tank level control and a 2oo3 overpressure shutdown. They are for learning, not verified safety designs.
+
+### Fixed
+- Transformers follow the ratio in their value. Until now every control transformer worked as 230/24V and every three-phase one as 1:1, whatever was written on it. The motor starter example now says 230/24V, which is how it is connected.
+- Wires joined only by the same net name, also on different sheets, are now connected in the simulation as they already were in the checks.
+
 ## 2.6.0: 2026-12-24
 
 ### Added

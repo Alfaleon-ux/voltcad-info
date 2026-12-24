@@ -8,7 +8,7 @@
 
 [**Open VoltCAD**](https://www.voltcad.sproject.id) · [**Open VoltLEARN**](https://www.voltlearn.sproject.id) · [The Volt Fams](https://www.volta.sproject.id) · [Changelog](CHANGELOG.md)
 
-[![Version](https://img.shields.io/badge/version-2.6.0-E8E8E8?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.7.1-E8E8E8?style=flat-square)](CHANGELOG.md)
 
 [![Rust](https://img.shields.io/badge/Rust-2024%20Edition-000000?style=flat-square&logo=rust)](https://www.rust-lang.org/)
 [![WebAssembly](https://img.shields.io/badge/WebAssembly-wasm32-654FF0?style=flat-square&logo=webassembly)](https://webassembly.org/)
@@ -77,6 +77,7 @@ VoltCAD and VoltLEARN share one version number and speak English, Indonesian, Ja
 - **IEC 60617 Symbols & Datasheet-Backed Parts:** Configure push-buttons (NO/NC, spring return/push-push, cap color), pilot lamps (IEC 60757 letter codes), thermal overload relays (LRD range, `Ir` setting, trip class, manual/auto reset), 3-wire proximity/photo sensors (PNP/NPN, NO/NC), timers, breakers, fuses, contactors, and 3-phase motors.
 - **Smart Drafting & Group Editing:** Orthogonal wiring, auto-wire (desktop), box/crossing selection, group move/rotate/mirror, copy/cut/paste with automatic designator renumbering, and obstacle-aware label placement.
 - **Multi-Sheet & Cross-References:** Nets with matching names connect across sheets; electrical rules checks (ERC/DRC) detect shorts, floating pins, duplicate designators, dangling wires, and orphan contacts.
+- **Electronics & Instrumentation (simulated):** Logic gates, flip-flops, 555, thyristor and triac, an oscilloscope and digital meters that show live on the sheet, and ISA-5.1 style transmitters, controllers, valves and tanks joined by their loop number.
 - **Versioned Library Packs (`.voltlib`, desktop):** Install, update, downgrade, disable, or export custom symbol and isometric component packs with schema validation before installation.
 - **Single-Line Diagrams (SLD, web):** Sheets of their own with single-line symbols, in the same project as the circuit sheets; the BOM counts a device drawn on both once.
 - **Drawing Sheets A4 to A0 (web):** PDF and SVG with an ISO 5457 frame and grid, a title block with ISO 7200 fields, an automatic legend and drawing notes. (Laid out after these standards; not a certification.)
