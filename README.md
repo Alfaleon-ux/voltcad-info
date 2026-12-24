@@ -8,7 +8,7 @@
 
 [**Open VoltCAD**](https://www.voltcad.sproject.id) · [**Open VoltLEARN**](https://www.voltlearn.sproject.id) · [The Volt Fams](https://www.volta.sproject.id) · [Changelog](CHANGELOG.md)
 
-[![Version](https://img.shields.io/badge/version-2.7.1-E8E8E8?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.9.0-E8E8E8?style=flat-square)](CHANGELOG.md)
 
 [![Rust](https://img.shields.io/badge/Rust-2024%20Edition-000000?style=flat-square&logo=rust)](https://www.rust-lang.org/)
 [![WebAssembly](https://img.shields.io/badge/WebAssembly-wasm32-654FF0?style=flat-square&logo=webassembly)](https://webassembly.org/)
@@ -93,7 +93,7 @@ VoltCAD and VoltLEARN share one version number and speak English, Indonesian, Ja
 - **18 Structured Lessons & Examples:** Includes DOL 3-phase motor starter, Star-Delta starter, Forward/Reverse with interlock, On-delay timer, and RC low-pass filter.
 - **Assembled & Exploded Isometric Component Studies:** Interactive 3D-projected isometric breakdowns for 6 industrial Schneider Electric components (`LC1D09` contactor, `iC60N C16` MCB, `LRD10` overload relay, `GV2ME10` motor breaker, `XB5AA31` push-button, `XB5AS8445` emergency stop) with synchronized pin/part highlighting and PDF/SVG export.
 - **Fault-Finding Cases (`LFE-084`–`LFE-091`):** Practice diagnosing hidden faults inside the real simulator using meters and oscilloscope traces.
-- **Glossary & Question Banks (EN / ID):** 160 ANSI/IEEE C37.2 device numbers, 151 electrical terms, 88 industry terms, and 100+ randomized quiz questions per lesson.
+- **Glossary & Question Banks (EN / ID):** 160 ANSI/IEEE C37.2 device numbers, 190 electrical terms, 114 industry terms, and more than 2,400 randomized quiz questions over 30 lessons.
 
 ### 4. Web & Multi-Tenant Cloud
 - **Cloudflare Workers + D1 Web Edition:** Google OAuth2/OIDC (PKCE) authentication, shared team workspaces, email invitations, role-based membership, optimistic revision locking, and CSP-hardened static WASM serving.
@@ -121,11 +121,11 @@ VoltCAD and VoltLEARN share one version number and speak English, Indonesian, Ja
   <tr>
     <td align="center" width="50%">
       <img src="shots/voltlearn.webp" alt="VoltLEARN" width="100%">
-      <br><sub><b>VoltLEARN</b>: 18 lessons with live circuits</sub>
+      <br><sub><b>VoltLEARN</b>: 30 lessons with live circuits</sub>
     </td>
     <td align="center" width="50%">
       <img src="shots/glossary.webp" alt="Glossary" width="100%">
-      <br><sub><b>Glossary</b>: 399 ANSI, electrical and industry terms</sub>
+      <br><sub><b>Glossary</b>: 464 ANSI, electrical and industry terms</sub>
     </td>
   </tr>
 </table>

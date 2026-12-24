@@ -1,5 +1,31 @@
 # Changelog
 
+## 2.9.0: 2026-12-24
+
+### Added
+- **Slice view for component studies in VoltLEARN.** A new button beside *Assembled* and *Exploded* cuts the part open; the slider moves the cut through it. Cut material is hatched. Works for all 12 studies and in the SVG export.
+- **Six new component studies:** three-phase motor, 10 × 38 fuse, control transformer, M18 inductive sensor, plug-in relay and control valve. They are generic teaching models with typical values, not products of a brand.
+- **12 new lessons** (30 in all) on the example circuits of VoltCAD: single-line diagram, logic gates, 555 timer, binary counter, op-amp, DC power supply, 4-20 mA loop, level control, HIPPS, motor, relay and control valve.
+- **13 new fault cases** (21 in all). Each one is simulated in a test that checks that the symptom in the text appears.
+- **65 new glossary terms** (464 in all) on electronics, motors, relays, instrumentation, valves and process safety, with sources.
+- **498 new quiz questions** (2,426 in all). The 12 new lessons have about 40 questions each; the older ones keep more than 100.
+- All of it in English and Indonesian; the buttons and notes in all six languages.
+
+### Changed
+- The lab of a single-line diagram no longer offers to simulate it: it is a drawing only.
+- The HIPPS example has more room between its pressure switches, so their tags no longer overlap.
+
+## 2.8.0: 2026-12-24
+
+### Added
+- **Soft launch promo on all three sites:** VoltCAD Pro free for 3 months for 10 testers. VoltCAD (bar and sign-in page) and VoltLEARN show a button with a golden edge that breathes; THE VOLT FAMS has its own section after the prices. All of them open the sign-up form and disappear by themselves when it closes, at the end of 10 January 2027 (Jakarta). Accounts that already have Pro don't see the button.
+- **Voltå icons for the three sites:** VoltCAD (Voltå and "CAD"), VoltLEARN (Voltå and a book) and VOLT FAMS (Voltå in front of two grey ones). They replace the names on the buttons between the sites; the name shows under the pointer and is read by screen readers.
+- A VOLT FAMS button in VoltCAD and VoltLEARN.
+
+### Changed
+- The language picker in the bars shows a short code (EN, ID, JP, CN, ES, DE) and has the size of the buttons beside it. The profile form keeps the full names.
+- Soft launch places go to people picked from the sign-up form, not to the first 10.
+
 ## 2.7.1: 2026-12-24
 
 ### Added
